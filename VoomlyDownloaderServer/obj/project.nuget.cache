@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "O5lSEuIe/og=",
+  "success": true,
+  "projectFilePath": "F:\\Projects\\guilherme-lima\\VoomlyDownloaderExtension\\VoomlyDownloaderServer\\VoomlyDownloaderServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GuiOL\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.4\\microsoft.net.illink.tasks.9.0.4.nupkg.sha512",
+    "C:\\Users\\GuiOL\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\9.0.4\\microsoft.netcore.app.runtime.win-x64.9.0.4.nupkg.sha512",
+    "C:\\Users\\GuiOL\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\9.0.4\\microsoft.windowsdesktop.app.runtime.win-x64.9.0.4.nupkg.sha512",
+    "C:\\Users\\GuiOL\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\9.0.4\\microsoft.aspnetcore.app.runtime.win-x64.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

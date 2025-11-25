@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>m3u8 Downloader</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      width: 320px;
+      background-color: #1e1e1e;
+      color: #f3f3f3;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #00bfff;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    select, input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 8px;
+      border-radius: 6px;
+      border: 1px solid #444;
+      background-color: #2b2b2b;
+      color: #fff;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      background-color: #00bfff;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px;
+      margin-top: 12px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    button:hover {
+      background-color: #0099cc;
+    }
+    .footer {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <h3>🎬 m3u8 Downloader</h3>
+  <label for="m3u8List">Selecione o arquivo:</label>
+  <select id="m3u8List"></select>
+
+  <input id="fileName" placeholder="Nome do arquivo (sem .mp4)">
+  <input id="savePath" placeholder="Caminho local (ex: C:\Videos)">
+  
+  <button id="downloadBtn">Baixar com FFmpeg</button>
+
+  <div class="footer">Powered by .NET + FFmpeg</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

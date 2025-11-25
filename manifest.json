@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "m3u8 Downloader",
+  "version": "1.0",
+  "description": "Detecta arquivos .m3u8 e envia para server baixar via ffmpeg.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "downloads",
+    "activeTab",
+    "storage",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

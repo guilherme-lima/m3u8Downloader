@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "GuK+NDUWcJsDUoxPBMFIaqt6DlG9AK9d8XJxAtHo08E=",
+  "Source": "VoomlyDownloaderServer",
+  "BasePath": "_content/VoomlyDownloaderServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
