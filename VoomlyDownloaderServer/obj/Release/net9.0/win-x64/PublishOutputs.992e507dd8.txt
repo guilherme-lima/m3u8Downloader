@@ -1,8 +1,0 @@
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\publish\web.config
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\appsettings.Development.json
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\appsettings.json
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\publish\appsettings.Development.json
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\publish\appsettings.json
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\publish\VoomlyDownloaderServer.staticwebassets.endpoints.json
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\VoomlyDownloaderServer.pdb
-F:\Projects\guilherme-lima\VoomlyDownloaderExtension\VoomlyDownloaderServer\publish\VoomlyDownloaderServer.exe

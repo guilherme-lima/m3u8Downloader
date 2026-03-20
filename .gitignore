@@ -1,0 +1,13 @@
+# C#
+VoomlyDownloaderServer/bin/
+VoomlyDownloaderServer/obj/
+
+# IDEs
+VoomlyDownloaderServer/.idea/
+.vs/
+.idea/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
